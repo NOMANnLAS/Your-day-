@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================
+     LOADER
+========================= -->
+
+<div id="loader">
+
+    <div id="heartButton">
+
+        <div class="heart"></div>
+
+        <span>Click Me ❤️</span>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     MAIN WEBSITE
+========================= -->
+
+<section id="website">
+
+    <!-- Moon -->
+    <div class="moon"></div>
+
+    <!-- Stars -->
+    <div id="stars"></div>
+
+    <!-- Floating Hearts -->
+    <div id="floatingHearts"></div>
+
+    <!-- Heart Tree -->
+    <div class="treeSection">
+
+        <div id="heartTree"></div>
+
+    </div>
+
+    <!-- Left Content -->
+
+    <div class="content">
+
+        <h1 id="title">
+            Happy Birthday ❤️
+        </h1>
+
+        <p id="typewriter"></p>
+
+        <!-- Countdown -->
+
+        <div id="countdown">
+
+            <div class="box">
+                <h2 id="days">00</h2>
+                <span>Days</span>
+            </div>
+
+            <div class="box">
+                <h2 id="hours">00</h2>
+                <span>Hours</span>
+            </div>
+
+            <div class="box">
+                <h2 id="minutes">00</h2>
+                <span>Minutes</span>
+            </div>
+
+            <div class="box">
+                <h2 id="seconds">00</h2>
+                <span>Seconds</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Fireworks Canvas -->
+
+    <canvas id="fireworks"></canvas>
+
+    <!-- Music -->
+
+    <audio id="music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html><!-- =========================
+     MESSAGE CARD
+========================= -->
+
+<div id="wishCard">
+
+    <div class="glass">
+
+        <h2>For You ❤️</h2>
+
+        <p id="wishText">
+        </p>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     PARTICLES
+========================= -->
+
+<div id="particles"></div>
+
+<!-- =========================
+     HEART BLAST
+========================= -->
+
+<div id="heartBlast"></div>
+
+<!-- =========================
+     BACKGROUND GLOW
+========================= -->
+
+<div class="bgGlow glow1"></div>
+
+<div class="bgGlow glow2"></div>
+
+<div class="bgGlow glow3"></div>
+
+<!-- =========================
+     FIREWORK CANVAS
+========================= -->
+
+<canvas id="fireworksCanvas"></canvas>
+
+<!-- =========================
+     AUDIO
+========================= -->
+
+<audio id="bgMusic" preload="auto">
+
+    <source src="music.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- =========================
+     LIBRARIES
+========================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
